@@ -1,7 +1,7 @@
 {
   "spider": "https://github.com/cluntop/tvbox/raw/main/pg.jar",
   "wallpaper": "http://tool.teyonds.com/api",
-  "notice": "🦉🐬[dolphin19]20261227-A🐬🦉",
+  "notice": "🦉🐬[dolphin19]20261227-B🐬🦉",
   
   "sites": [
       {
@@ -154,12 +154,12 @@
   },
 ///======================================================================== 
     ///****From Zakatv******
-{"name":"🆕🔞AV01┃无码破解·多码率","key":"zakav01","type":3,"api":"csp_ZakaAv01Amns","searchable":1,"quickSearch":1,"changeable":0,"group":"🔞 ","jar": "https://raw.githubusercontent.com/jwarrenrzflynn/zakatv-cfg/main/files/ai-zhineng.jar",},
-{"name":"🆕🔞18AV主站┃本地代理","key":"av18avmcg","type":3,"api":"csp_Zaka18avMcgAmns","searchable":1,"quickSearch":1,"changeable":0,"group":"🔞 ","jar": "https://raw.githubusercontent.com/jwarrenrzflynn/zakatv-cfg/main/files/ai-zhineng.jar",},
-{"name":"🆕🔞Avbebe┃H動畫里番","key":"ZakaAvbebe","type":3,"api":"csp_ZakaAvbebeAmns","searchable":1,"quickSearch":1,"changeable":0,"group":"🔞 ","jar": "https://raw.githubusercontent.com/jwarrenrzflynn/zakatv-cfg/main/files/ai-zhineng.jar",},
-{"name":"👑帝皇影视┃4.5万部","key":"ZakaGetav","type":3,"api":"csp_ZakaGetavAmns","searchable":1,"quickSearch":1,"changeable":0,"ext":{"host":"https://getav.me","static":"https://static.worldstatic.com","brand":"👑帝皇影视","tg":"https://t.me/+3t5XRPPo9mlkZDRl"},"group":"🔞 ","jar": "https://raw.githubusercontent.com/jwarrenrzflynn/zakatv-cfg/main/files/ai-zhineng.jar",},{"name":"👑帝皇影视┃黄色仓库","key":"Zaka69ck","type":3,"api":"csp_Zaka69ckAmns","searchable":1,"quickSearch":1,"changeable":0,"ext":{"brand":"👑帝皇影视","tg":"https://t.me/+3t5XRPPo9mlkZDRl"},"group":"🔞 ","jar": "https://raw.githubusercontent.com/jwarrenrzflynn/zakatv-cfg/main/files/ai-zhineng.jar",}
-{"name":"🎬123AV┃原生","key":"Zaka123av","type":3,"api":"csp_Zaka123avAmns","searchable":1,"quickSearch":1,"changeable":0,"group":"🔞 ","jar": "https://raw.githubusercontent.com/jwarrenrzflynn/zakatv-cfg/main/files/ai-zhineng.jar",},
-{"name":"🔞Hanime1┃里番H动漫","key":"hanime","type":3,"api":"csp_ZakaHmAmns","searchable":1,"quickSearch":1,"changeable":0,"group":"🔞 ","jar": "https://raw.githubusercontent.com/jwarrenrzflynn/zakatv-cfg/main/files/ai-zhineng.jar",},
+{"name":"🆕🔞AV01┃无码破解·多码率","key":"zakav01","type":3,"api":"csp_ZakaAv01Amns","searchable":1,"quickSearch":1,"changeable":0,"group":"🔞 ","jar": "https://github.com/franksun1211/TXT/raw/main/TVbox/dolphin18/ai-zhineng.jar"},
+{"name":"🆕🔞18AV主站┃本地代理","key":"av18avmcg","type":3,"api":"csp_Zaka18avMcgAmns","searchable":1,"quickSearch":1,"changeable":0,"group":"🔞 ","jar": "https://github.com/franksun1211/TXT/raw/main/TVbox/dolphin18/ai-zhineng.jar"},
+{"name":"🆕🔞Avbebe┃H動畫里番","key":"ZakaAvbebe","type":3,"api":"csp_ZakaAvbebeAmns","searchable":1,"quickSearch":1,"changeable":0,"group":"🔞 ","jar": "https://github.com/franksun1211/TXT/raw/main/TVbox/dolphin18/ai-zhineng.jar"},
+{"name":"👑帝皇影视┃4.5万部","key":"ZakaGetav","type":3,"api":"csp_ZakaGetavAmns","searchable":1,"quickSearch":1,"changeable":0,"ext":{"host":"https://getav.me","static":"https://static.worldstatic.com","brand":"👑帝皇影视","tg":"https://t.me/+3t5XRPPo9mlkZDRl"},"group":"🔞 ","jar": "https://github.com/franksun1211/TXT/raw/main/TVbox/dolphin18/ai-zhineng.jar"},{"name":"👑帝皇影视┃黄色仓库","key":"Zaka69ck","type":3,"api":"csp_Zaka69ckAmns","searchable":1,"quickSearch":1,"changeable":0,"ext":{"brand":"👑帝皇影视","tg":"https://t.me/+3t5XRPPo9mlkZDRl"},"group":"🔞 ","jar": "https://github.com/franksun1211/TXT/raw/main/TVbox/dolphin18/ai-zhineng.jar"}
+{"name":"🎬123AV┃原生","key":"Zaka123av","type":3,"api":"csp_Zaka123avAmns","searchable":1,"quickSearch":1,"changeable":0,"group":"🔞 ","jar": "https://github.com/franksun1211/TXT/raw/main/TVbox/dolphin18/ai-zhineng.jar"},
+{"name":"🔞Hanime1┃里番H动漫","key":"hanime","type":3,"api":"csp_ZakaHmAmns","searchable":1,"quickSearch":1,"changeable":0,"group":"🔞 ","jar": "https://github.com/franksun1211/TXT/raw/main/TVbox/dolphin18/ai-zhineng.jar"},
 
 
 
