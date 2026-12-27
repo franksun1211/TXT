@@ -1,7 +1,7 @@
 {
   "spider": "https://github.com/cluntop/tvbox/raw/main/pg.jar",
   "wallpaper": "http://tool.teyonds.com/api",
-  "notice": "🦚🐬[dolphin19]20261227-A🐬🦚",
+  "notice": "🦉🐬[dolphin19]20261227-A🐬🦉",
   
   "sites": [
       {
@@ -153,6 +153,11 @@
    }
   },
 ///======================================================================== 
+{"name":"🆕🔞AV01┃无码破解·多码率","key":"zakav01","type":3,"api":"csp_ZakaAv01Amns","searchable":1,"quickSearch":1,"changeable":0,"group":"🔞 成人专区"},
+
+
+
+///===========================================================================    
 {
       "key": "wddj",
       "name": "🐬[成人短剧]黄豆短剧.py🔞",
