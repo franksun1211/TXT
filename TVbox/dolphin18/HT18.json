@@ -65,7 +65,7 @@
     {
       "key": "hsck",
       "name": "🐬hsck采集🔞",
-      "type": 1,
+      "type": 0,
       "api": "https://hsckzy888.com/api.php/provide/vod/at/xml/",
       "playUrl": "https://jx.bfhsck.com/m3u8/?url=",
       "searchable": 1,
