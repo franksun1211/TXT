@@ -1,7 +1,7 @@
 {
   "spider": "",
   "wallpaper": "http://tool.teyonds.com/api",
-  "notice": "🐬[dolphin18]202608026🐬",
+  "notice": "🐬[dolphin18]20261227🐬",
   
   "sites": [
       {
@@ -58,6 +58,16 @@
       "name": "🐬[伦理]艾旦影视采集🔞",
       "type": 1,
       "api": "https://lovedan.net/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "hsck",
+      "name": "🐬hsck🔞",
+      "type": 1,
+      "api": "https://hsckzy888.com/api.php/provide/vod/at/xml/",
+      "playUrl": "https://jx.bfhsck.com/m3u8/?url=",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
