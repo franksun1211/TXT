@@ -1,7 +1,7 @@
 {
   "spider": "https://github.com/cluntop/tvbox/raw/main/pg.jar",
   "wallpaper": "http://tool.teyonds.com/api",
-  "notice": "🦉🐬[dolphin19]20261227-B🐬🦉",
+  "notice": "🦉🐬[dolphin19]20261227-C🐬🦉",
   
   "sites": [
       {
@@ -152,7 +152,7 @@
     }
    }
   },
-///======================================================================== 
+/*//======================================================================== 
     ///****From Zakatv******
 {"name":"🆕🔞AV01┃无码破解·多码率","key":"zakav01","type":3,"api":"csp_ZakaAv01Amns","searchable":1,"quickSearch":1,"changeable":0,"group":"🔞 ","jar": "https://github.com/franksun1211/TXT/raw/main/TVbox/dolphin18/ai-zhineng.jar"},
 {"name":"🆕🔞18AV主站┃本地代理","key":"av18avmcg","type":3,"api":"csp_Zaka18avMcgAmns","searchable":1,"quickSearch":1,"changeable":0,"group":"🔞 ","jar": "https://github.com/franksun1211/TXT/raw/main/TVbox/dolphin18/ai-zhineng.jar"},
@@ -163,7 +163,7 @@
 
 
 
-///===========================================================================    
+///===========================================================================   */ 
 {
       "key": "wddj",
       "name": "🐬[成人短剧]黄豆短剧.py🔞",
