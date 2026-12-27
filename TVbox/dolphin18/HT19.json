@@ -1,5 +1,5 @@
 {
-  "spider": "",
+  "spider": "https://github.com/cluntop/tvbox/raw/main/pg.jar",
   "wallpaper": "http://tool.teyonds.com/api",
   "notice": "🦚🐬[dolphin19]20261227🐬🦚",
   
@@ -10,7 +10,138 @@
       "type": 3,
       "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/dolphin18/ext/missav🔞.js"
     }, 
-    {
+///==================================================================    
+///from *****CLUNTOP*****
+
+{
+   "key": "Zuise",
+   "name": "最色",
+   "type": 3,
+   "api": "csp_Zuise"
+  },
+{
+   "key": "py_porn",
+   "name": "肉视频[py]",
+   "type": 3,
+   "api": "https://github.com/cluntop/tvbox/raw/main/js/ss/porn.py",
+   "ext": {}
+  },
+  {
+   "key": "py_huangguo",
+   "name": "黄果短剧[py]",
+   "type": 3,
+   "api": "https://github.com/cluntop/tvbox/raw/main/js/ss/huangguo.py",
+   "ext": {}
+  },
+  {
+   "key": "py_huangdou",
+   "name": "黄豆短剧[py]",
+   "type": 3,
+   "api": "https://github.com/cluntop/tvbox/raw/main/js/ss/huangdou.py",
+   "ext": {}
+  },
+  {
+   "key": "py_ysttv",
+   "name": "成人短剧[py]",
+   "type": 3,
+   "api": "https://github.com/cluntop/tvbox/raw/main/py/ysttv.py",
+   "ext": {}
+  },
+  {
+   "key": "py_lsys111",
+   "name": "恋丝影视[py]",
+   "type": 3,
+   "api": "https://github.com/cluntop/tvbox/raw/main/js/ss/lsys111.py",
+   "ext": {}
+  },
+  {
+   "key": "py_rolizxwnoble",
+   "name": "乱伦仓库[py]",
+   "type": 3,
+   "api": "https://github.com/cluntop/tvbox/raw/main/js/ss/rolizxwnoble.py",
+   "ext": {}
+  },
+  {
+   "key": "py_shaofu36",
+   "name": "少妇喝了[py]",
+   "type": 3,
+   "api": "https://github.com/cluntop/tvbox/raw/main/js/ss/shaofu36.py",
+   "ext": {}
+  },
+  {
+   "key": "py_xx01",
+   "name": "猎奇影视[py]",
+   "type": 3,
+   "api": "https://github.com/cluntop/tvbox/raw/main/js/ss/xx01.py",
+   "ext": {}
+  },
+  {
+   "key": "py_ybhz51",
+   "name": "玉蚌含珠[py]",
+   "type": 3,
+   "api": "https://github.com/cluntop/tvbox/raw/main/js/ss/ybhz51.py",
+   "ext": {}
+  },
+  {
+   "key": "py_花都",
+   "name": "花都影院[py]",
+   "type": 3,
+   "api": "https://github.com/cluntop/tvbox/raw/main/js/ss/花都影院.py",
+   "ext": {}
+  },
+ {
+   "key": "123av",
+   "name": "123AV[js]",
+   "jar": "https://github.com/cluntop/tvbox/raw/main/jar/gm.jar",
+   "type": 3,
+   "timeout": 60,
+   "style": {
+    "type": "rect",
+    "ratio": 1.49
+   },
+   "api": "csp_GM",
+   "ext": {
+    "userScript": "https://github.com/cluntop/tvbox/raw/main/js/123av.user.js",
+    "debug": false,
+    "webViewSettings": {
+     "blockNetworkImage": true,
+     "blockList":[
+      "*.ico",
+      "*.png",
+      "*.jpg",
+      "*.vtt",
+      "*.css*",
+      "https://*.googleapis.com/*",
+      "https://*.googletagmanager.com/*",
+      "https://*.recombee.com/*",
+      "https://*.google-analytics.com/*",
+      "https://njav.tv/recomm/items/*"
+     ]
+    },
+    "playUrlMatch":[
+     "https://*/v.m3u8"
+    ],
+    "spider": {
+     "homeContent": {
+      "loadUrl": "https://123av.com/zh/dm9"
+     },
+     "categoryContent": {
+      "loadUrl": "https://123av.com/zh/${tid}?page=${pg:-1}${filter:-}${sort:-}"
+     },
+     "detailContent": {
+      "loadUrl": "https://123av.com/zh/${id}"
+     },
+     "playerContent": {
+      "loadUrl": "https://123av.com/zh/${vod_id}"
+     },
+     "searchContent": {
+      "loadUrl": "https://123av.com/zh/search?keyword=${key}&page=${pg:-1}"
+     }
+    }
+   }
+  },
+///======================================================================== 
+{
       "key": "wddj",
       "name": "🐬[成人短剧]黄豆短剧.py🔞",
       "type": 3,
