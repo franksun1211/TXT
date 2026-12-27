@@ -1,7 +1,7 @@
 {
   "spider": "https://github.com/cluntop/tvbox/raw/main/pg.jar",
   "wallpaper": "http://tool.teyonds.com/api",
-  "notice": "🦚🐬[dolphin19]20261227🐬🦚",
+  "notice": "🦚🐬[dolphin19]20261227-A🐬🦚",
   
   "sites": [
       {
@@ -62,6 +62,18 @@
    "ext": {}
   },
   {
+   "key": "Hanime",
+   "name": "Hanime[py]",
+   "type": 3,
+   "api": "https://github.com/cluntop/tvbox/raw/main/py/Hanime.py"
+  },
+  {
+   "key": "18AV",
+   "name": "18AV",
+   "type": 3,
+   "api": "csp_Eighteen"
+  },
+    {
    "key": "py_shaofu36",
    "name": "少妇喝了[py]",
    "type": 3,
