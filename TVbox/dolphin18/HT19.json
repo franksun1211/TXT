@@ -1,7 +1,7 @@
 {
   "spider": "https://github.com/cluntop/tvbox/raw/main/pg.jar",
   "wallpaper": "http://tool.teyonds.com/api",
-  "notice": "🦉🐬[dolphin19]20261227-C🐬🦉",
+  "notice": "🦉🐬[dolphin19]20261228🐬🦉",
   
   "sites": [
       {
@@ -164,6 +164,69 @@
 
 
 ///===========================================================================   */ 
+////From OKGUU:::::
+
+    
+    {
+      "key": "[吃瓜]51视频🔞",
+      "name": "[吃瓜]51视频🔞",
+      "type": 3,
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/dolphin18/ext/51SP.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    
+    {
+      "key": "[成人]18AV🔞",
+      "name": "[成人]18AV🔞",
+      "type": 3,
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/dolphin18/ext/18AV.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+   
+    {
+      "key": "[成人]GetAV🔞",
+      "name": "[成人]GetAV🔞",
+      "type": 3,
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/dolphin18/ext/getav.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    
+    {
+      "key": "[成人]外卖媛AV🔞",
+      "name": "[成人]外卖媛AV🔞",
+      "type": 3,
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/dolphin18/ext/WMY.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "[成人]天美影院🔞",
+      "name": "[成人]天美影院🔞",
+      "type": 3,
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/dolphin18/ext/TMYS.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    
+    {
+      "key": "[成人]色花堂🔞",
+      "name": "[成人]色花堂🔞",
+      "type": 3,
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/dolphin18/ext/SHT.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    
+////==========================================    
 {
       "key": "wddj",
       "name": "🐬[成人短剧]黄豆短剧.py🔞",
