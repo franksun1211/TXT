@@ -9,25 +9,25 @@
       "key": "果果短剧",
       "name": "果果短剧.py",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/果果短剧.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/果果短剧.py"
     },
     {
       "key": "多聚短剧",
       "name": "多聚短剧.py",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/多聚短剧.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/多聚短剧.py"
     },
     {
       "key": "喜马拉雅",
       "name": "喜马拉雅.py",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/喜马拉雅.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/喜马拉雅.py"
     },
     {
       "key": "瑟瑟直播",
       "name": "瑟瑟直播.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/瑟瑟直播.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/瑟瑟直播.py"
     },
     
   
@@ -35,49 +35,49 @@
       "key": "123AV",
       "name": "123AV.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/123AV.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/123AV.py"
     },
     {
       "key": "HoHoJ",
       "name": "HoHoJ.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/HoHoJ.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/HoHoJ.py"
     },
     {
       "key": "owoav",
       "name": "owoav.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/owoav.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/owoav.py"
     },
     {
       "key": "javmenu",
       "name": "javmenu.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/javmenu.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/javmenu.py"
     },
     {
       "key": "bestjavporn",
       "name": "bestjavporn.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/bestjavporn.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/bestjavporn.py"
     },
     {
       "key": "freepornvideos",
       "name": "freepornvideos.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/freepornvideos.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/freepornvideos.py"
     },
     {
       "key": "getav",
       "name": "getav.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/getav.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/getav.py"
     },
     {
       "key": "avtoday",
       "name": "avtoday.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/avtoday.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/avtoday.py"
     },
     {
       "key": "supjav_CF",
@@ -89,703 +89,703 @@
       "key": "javdb",
       "name": "javdb.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/javdb.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/javdb.py"
     },
     {
       "key": "avjoy",
       "name": "avjoy.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/avjoy.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/avjoy.py"
     },
     {
       "key": "pornlulu",
       "name": "pornlulu.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/pornlulu.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/pornlulu.py"
     },
     {
       "key": "theporny",
       "name": "theporny.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/theporny.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/theporny.py"
     },
     {
       "key": "javhd",
       "name": "javhd.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/javhd.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/javhd.py"
     },
     {
       "key": "ggjav",
       "name": "ggjav.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/ggjav.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/ggjav.py"
     },
     {
       "key": "FCJAV",
       "name": "FCJAV.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/FCJAV.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/FCJAV.py"
     },
     {
       "key": "missav_1",
       "name": "missav_1.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/missav_1.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/missav_1.py"
     },
     {
       "key": "MissAV_3",
       "name": "MissAV_3.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/MissAV_3.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/MissAV_3.py"
     },
     {
       "key": "Jable",
       "name": "Jable.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/Jable.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/Jable.py"
     },
     {
       "key": "Jable_1",
       "name": "Jable_1.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/Jable_1.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/Jable_1.py"
     },
     {
       "key": "AdultpornaAV",
       "name": "AdultpornaAV.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/AdultpornaAV.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/AdultpornaAV.py"
     },
     {
       "key": "Xvideos",
       "name": "Xvideos.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/Xvideos.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/Xvideos.py"
     },
     {
       "key": "Pornhub",
       "name": "Pornhub.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/Pornhub.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/Pornhub.py"
     },
     {
       "key": "xhamster",
       "name": "xhamster.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/xhamster.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/xhamster.py"
     },
     {
       "key": "eporner",
       "name": "EPORNER.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/EPORNER.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/EPORNER.py"
     },
     {
       "key": "fullhd",
       "name": "FullHD.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/FullHD.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/FullHD.py"
     },
     {
       "key": "BadNews",
       "name": "BadNews.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/BadNews.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/BadNews.py"
     },
     {
       "key": "fulleroticmovies",
       "name": "fulleroticmovies.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/fulleroticmovies.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/fulleroticmovies.py"
     },
     {
       "key": "TnAflix",
       "name": "TnAflix.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/TnAflix.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/TnAflix.py"
     },
     {
       "key": "kiss",
       "name": "kiss.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/kiss.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/kiss.py"
     },
     {
       "key": "FCJAVXF",
       "name": "FCJAVXF.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/FCJAVXF.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/FCJAVXF.py"
     },
     {
       "key": "AVTO",
       "name": "AVTO.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/AVTO.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/AVTO.py"
     },
     {
       "key": "AVtop110",
       "name": "AVtop110.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/AVtop110.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/AVtop110.py"
     },
     {
       "key": "JAVgo",
       "name": "JAVgo.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/JAVgo.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/JAVgo.py"
     },
     {
       "key": "javsb",
       "name": "javsb.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/javsb.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/javsb.py"
     },
     {
       "key": "pinporn",
       "name": "pinporn.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/pinporn.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/pinporn.py"
     },
     {
       "key": "321av",
       "name": "321av.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/321av.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/321av.py"
     },
     {
       "key": "sst",
       "name": "sst.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/sst.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/sst.py"
     },
     {
       "key": "lissav",
       "name": "lissav.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/lissav.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/lissav.py"
     },
     {
       "key": "avxq",
       "name": "avxq.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/avxq.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/avxq.py"
     },
     {
       "key": "heiliao",
       "name": "heiliao.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/heiliao.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/heiliao.py"
     },
     {
       "key": "黑料论坛",
       "name": "黑料论坛.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/黑料论坛.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/黑料论坛.py"
     },
     {
       "key": "今日看料",
       "name": "今日看料.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/今日看料.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/今日看料.py"
     },
     {
       "key": "黑料不打烊",
       "name": "黑料不打烊.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/黑料不打烊.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/黑料不打烊.py"
     },
     {
       "key": "黑料网",
       "name": "黑料网.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/黑料网.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/黑料网.py"
     },
     {
       "key": "一线黑料",
       "name": "一线黑料.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/一线黑料.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/一线黑料.py"
     },
     {
       "key": "xigua51",
       "name": "xigua51.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/xigua51.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/xigua51.py"
     },
     {
       "key": "51Hub",
       "name": "51Hub.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/51Hub.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/51Hub.py"
     },
     {
       "key": "57吃瓜",
       "name": "57吃瓜.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/57吃瓜.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/57吃瓜.py"
     },
     {
       "key": "51爆料终极完美版",
       "name": "51爆料终极完美版.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/51爆料终极完美版.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/51爆料终极完美版.py"
     },
     {
       "key": "51大赛终极完美版",
       "name": "51大赛终极完美版.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/51大赛终极完美版.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/51大赛终极完美版.py"
     },
     {
       "key": "91吃瓜中心终极完美版",
       "name": "91吃瓜中心终极完美版.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/91吃瓜中心终极完美版.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/91吃瓜中心终极完美版.py"
     },
     {
       "key": "网页吃瓜",
       "name": "网页吃瓜.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/网页吃瓜.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/网页吃瓜.py"
     },
     {
       "key": "007吃瓜",
       "name": "007吃瓜.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/007吃瓜.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/007吃瓜.py"
     },
     {
       "key": "91吃瓜中心",
       "name": "91吃瓜中心.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/91吃瓜中心.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/91吃瓜中心.py"
     },
     {
       "key": "91大赛",
       "name": "91大赛(无封面).py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/91大赛.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/91大赛.py"
     },
     {
       "key": "91吃瓜喽(瑟+瓜)",
       "name": "91吃瓜喽(瑟+瓜).py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/91吃瓜喽(瑟+瓜).py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/91吃瓜喽(瑟+瓜).py"
     },
     {
       "key": "91porn",
       "name": "91porn.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/91porn.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/91porn.py"
     },
     {
       "key": "91porn_1",
       "name": "91porn_1.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/91porn_1.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/91porn_1.py"
     },
     {
       "key": "91Porn蝌蚪窝",
       "name": "91Porn蝌蚪窝.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/91Porn蝌蚪窝.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/91Porn蝌蚪窝.py"
     },
     {
       "key": "91热爆",
       "name": "91热爆.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/91热爆.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/91热爆.py"
     },
     {
       "key": "91porna",
       "name": "91porna.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/91porna.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/91porna.py"
     },
     {
       "key": "每日大赛",
       "name": "每日大赛.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/每日大赛.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/每日大赛.py"
     },
     {
       "key": "每日大乱斗",
       "name": "每日大乱斗.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/每日大乱斗.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/每日大乱斗.py"
     },
     {
       "key": "91成人短剧_1",
       "name": "91成人短剧_1.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/91成人短剧_1.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/91成人短剧_1.py"
     },
     {
       "key": "91出品短剧",
       "name": "91出品短剧.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/91出品短剧.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/91出品短剧.py"
     },
     {
       "key": "51短剧",
       "name": "51短剧.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/51短剧.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/51短剧.py"
     },
     {
       "key": "57短剧",
       "name": "57短剧.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/57短剧.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/57短剧.py"
     },
     {
       "key": "huangguo",
       "name": "huangguo.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/huangguo.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/huangguo.py"
     },
     {
       "key": "橙果短剧",
       "name": "橙果短剧.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/橙果短剧.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/橙果短剧.py"
     },
     {
       "key": "黄果漫剧",
       "name": "黄果漫剧.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/黄果漫剧.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/黄果漫剧.py"
     },
     {
       "key": "绿果鉴_瑟瑟",
       "name": "绿果鉴_瑟瑟.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/绿果鉴_瑟瑟.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/绿果鉴_瑟瑟.py"
     },
     {
       "key": "绿果鉴_瑟瑟_v2",
       "name": "绿果鉴_瑟瑟_v2.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/绿果鉴_瑟瑟_v2.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/绿果鉴_瑟瑟_v2.py"
     },
     {
       "key": "聚果鉴",
       "name": "聚果鉴.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/聚果鉴.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/聚果鉴.py"
     },
     {
       "key": "2048成人短剧",
       "name": "2048成人短剧.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/2048成人短剧.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/2048成人短剧.py"
     },
     {
       "key": "禁果短剧",
       "name": "禁果短剧.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/禁果短剧.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/禁果短剧.py"
     },
     {
       "key": "橙果",
       "name": "橙果.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/橙果.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/橙果.py"
     },
     {
       "key": "PTT短剧",
       "name": "PTT短剧.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/PTT短剧.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/PTT短剧.py"
     },
     {
       "key": "夜社短剧",
       "name": "夜社短剧.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/夜社短剧.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/夜社短剧.py"
     },
     {
       "key": "ASMR听书",
       "name": "ASMR听书.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/ASMR听书.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/ASMR听书.py"
     },
     {
       "key": "有声骚麦",
       "name": "有声骚麦.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/有声骚麦.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/有声骚麦.py"
     },
     {
       "key": "91动漫",
       "name": "91动漫.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/91动漫.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/91动漫.py"
     },
     {
       "key": "4k日本动漫",
       "name": "4k日本动漫.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/4k日本动漫.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/4k日本动漫.py"
     },
     {
       "key": "3d涩动漫",
       "name": "3d涩动漫.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/3d涩动漫.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/3d涩动漫.py"
     },
     {
       "key": "NM动漫",
       "name": "NM动漫.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/NM动漫.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/NM动漫.py"
     },
     {
       "key": "AVBeBe",
       "name": "AVBeBe.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/AVBeBe.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/AVBeBe.py"
     },
     {
       "key": "hanime1",
       "name": "hanime1动漫.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/hanime1.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/hanime1.py"
     },
     {
       "key": "hanime1_1",
       "name": "hanime1_1.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/hanime1_1.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/hanime1_1.py"
     },
     {
       "key": "hanime1_2",
       "name": "hanime1_2.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/hanime1_2.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/hanime1_2.py"
     },
     {
       "key": "KoreanBJ",
       "name": "KoreanBJ.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/KoreanBJ.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/KoreanBJ.py"
     },
     {
       "key": "UAA",
       "name": "UAA.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/UAA.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/UAA.py"
     },
     {
       "key": "UAA_1",
       "name": "UAA_1.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/UAA_1.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/UAA_1.py"
     },
     {
       "key": "UAA有声",
       "name": "UAA有声.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/UAA有声.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/UAA有声.py"
     },
     {
       "key": "推特APP",
       "name": "推特APP.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/推特APP.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/推特APP.py"
     },
     {
       "key": "推特涩涩",
       "name": "推特涩涩.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/推特涩涩.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/推特涩涩.py"
     },
     {
       "key": "推特涩涩_1",
       "name": "推特涩涩_1.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/推特涩涩_1.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/推特涩涩_1.py"
     },
     {
       "key": "推特涩涩_2",
       "name": "推特涩涩_2.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/推特涩涩_2.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/推特涩涩_2.py"
     },
     {
       "key": "truvaze",
       "name": "truvaze.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/truvaze.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/truvaze.py"
     },
     {
       "key": "Twitter精选",
       "name": "Twitter精选.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/Twitter精选.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/Twitter精选.py"
     },
     {
       "key": "草榴社区",
       "name": "草榴社区(关梯).py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/草榴社区.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/草榴社区.py"
     },
     {
       "key": "草榴社区",
       "name": "草榴社区_1(关梯).py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/草榴社区_1.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/草榴社区_1.py"
     },
     {
       "key": "糖心Vlog_1",
       "name": "糖心Vlog_1.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/糖心Vlog_1.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/糖心Vlog_1.py"
     },
     {
       "key": "海角乱伦",
       "name": "海角乱伦(关梯).py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/海角乱伦.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/海角乱伦.py"
     },
     {
       "key": "海角",
       "name": "海角.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/海角.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/海角.py"
     },
     {
       "key": "肉视频",
       "name": "肉视频｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/肉视频.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/肉视频.py"
     },
     {
       "key": "茄子精品",
       "name": "茄子精品.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/茄子精品.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/茄子精品.py"
     },
     {
       "key": "抖阴",
       "name": "抖阴.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/抖阴.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/抖阴.py"
     },
     {
       "key": "qinav",
       "name": "qinav.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/qinav.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/qinav.py"
     },
     {
       "key": "18av主站",
       "name": "18av主站.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/18av主站.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/18av主站.py"
     },
     {
       "key": "蜜桃AV",
       "name": "蜜桃AV.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/蜜桃AV.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/蜜桃AV.py"
     },
     {
       "key": "黄色仓库动态版",
       "name": "黄色仓库动态版.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/黄色仓库动态版.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/黄色仓库动态版.py"
     },
     {
       "key": "madou8",
       "name": "madou8.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/madou8.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/madou8.py"
     },
     {
       "key": "麻豆社",
       "name": "麻豆社.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/麻豆社.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/麻豆社.py"
     },
     {
       "key": "麻豆影院",
       "name": "麻豆影院.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/麻豆影院.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/麻豆影院.py"
     },
     {
       "key": "8X8X",
       "name": "8X8X.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/8X8X.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/8X8X.py"
     },
     {
       "key": "JAV36",
       "name": "JAV36.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/JAV36.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/JAV36.py"
     },
     {
       "key": "TOPTV",
       "name": "TOPTV.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/TOPTV.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/TOPTV.py"
     },
     {
       "key": "avgood",
       "name": "avgood.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/avgood.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/avgood.py"
     },
     {
       "key": "九九归一",
       "name": "九九归一.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/九九归一.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/九九归一.py"
     },
     {
       "key": "真它妈多分类",
       "name": "真它妈多分类.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/真它妈多分类.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/真它妈多分类.py"
     },
     {
       "key": "DSAV",
       "name": "DSAV.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/DSAV.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/DSAV.py"
     },
     {
       "key": "iQQTV",
       "name": "iQQTV.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/iQQTV.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/iQQTV.py"
     },
     {
       "key": "七哥大洋马",
       "name": "七哥大洋马.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/七哥大洋马.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/七哥大洋马.py"
     },
     {
       "key": "91jav",
       "name": "91jav.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/91jav.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/91jav.py"
     },
     {
       "key": "jjavss",
       "name": "jjavss.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/jjavss.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/jjavss.py"
     },
     {
       "key": "Px8x",
       "name": "Px8x.py｜🔞",
       "type": 3,
-      "api": "https://gh-proxy.com/https://github.com/ge6bu6/1/raw/main/py/Px8x.py"
+      "api": "https://github.com/franksun1211/TXT/raw/main/TVbox/ge6bu6/py/Px8x.py"
     }
   ],
 "parses": [
