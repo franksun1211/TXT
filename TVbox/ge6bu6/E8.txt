@@ -1,7 +1,7 @@
 {
   "spider": "",
   "wallpaper": "https://tu.ltyuanfang.cn/api/fengjing.php",
-  "notice": "[GE6]🍑1115-Aa🍑",
+  "notice": "[GE6]🍑1228🍑",
   "sites": [
    
    
